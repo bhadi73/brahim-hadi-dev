@@ -170,11 +170,9 @@ a) Make-belief analysis. Write a short story for choosing a couple of subpoints 
 
 > In short, Kybermittari is a free, quick way to find your gaps. ISO 27001 is the costly but official proof that you've closed them.
 >
-> Reference:\
-> - Official ISO page:
->
-> <https://www.iso.org/standard/27001>
+# Reference:
+> \- Official ISO page: <https://www.iso.org/standard/27001>
 >
 > \- Traficom Cybermeter – User guide: <https://terokarvinen.com/kybermittari/files/Kybermittari_Cybermeter_User_Guide_V1.pdf>
 >
-> \- Traficom Kybermittari spreadsheet: https://terokarvinen.com/kybermittari/files/Kybermittarin%20arviointity%C3%B6kalu_v2.1_20230829.xlsx
+> \- Traficom Kybermittari spreadsheet: <https://terokarvinen.com/kybermittari/files/Kybermittarin%20arviointity%C3%B6kalu_v2.1_20230829.xlsx>
