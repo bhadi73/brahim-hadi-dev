@@ -118,7 +118,9 @@ a) Make-belief analysis. Write a short story for choosing a couple of subpoints 
 
 > **Result:** objective 2 is at **MIL 1**. Two of the four level 2 practices count as implemented (50%), and Kybermittari requires more than 50%.
 >
-> b)How could Kybermittari process be really useless? How could it be really useful?\
+
+ 
+# b)How could Kybermittari process be really useless? How could it be really useful?\
 > \
 > **It is useless when:**
 
